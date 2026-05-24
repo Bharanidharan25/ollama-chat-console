@@ -1,0 +1,6 @@
+{
+  "name": "Ollama Chat Console",
+  "description": "A browser-based chat interface for interacting with local Ollama language models via a proxy server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
